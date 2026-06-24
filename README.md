@@ -36,7 +36,7 @@ Para lograr un producto robusto, escalable y con **costo cero ($0 USD/mes)**, se
 
 Podés interactuar con la aplicación final y probar la experiencia de usuario real haciendo clic en el siguiente enlace:
 
-👉 **[INGRESAR A LA APP DEL HOSTEL](https://hostel-visionup.softr.app)**
+👉 **[INGRESAR A LA APP DEL HOSTEL](https://visionlabs-bot.softr.app)**
 
 ---
 
